@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coin Flip</title>
+</head>
+<body>
+  
+  <script>
+    let randomNumber = Math.random();
+    
+
+    if(randomNumber < 0.5) {
+      console.log('heads');
+    } else {
+      console.log('tails');
+    }
+
+    let result =''
+
+    if(randomNumber < 0.5) {
+      result ='heads';
+    } else {
+      result = 'tails';
+    }
+    console.log(result);
+
+    let guess ='tails';
+     
+    if (guess === result) {
+       console.log('You win!');
+    } else  {
+      console.log('You lose!');
+    }
+
+    let message = guess === result ? 'You win' : 'You lose';
+    console.log(message);
+
+
+    
+
+  </script>
+</body>
+</html>

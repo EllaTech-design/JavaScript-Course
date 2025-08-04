@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+</head>
+<style>
+  body {
+    background-color: black;
+  }
+.Calculate {
+  width: 30px;
+  height: 30px;
+  background-color: rgb(230,230,0);
+  color: white;
+  border: none;
+  border-radius: 15px;
+}
+
+.Calculate-btn{
+  font-size: 8px;
+}
+
+.Calculate-1 {
+  width: 30px;
+  height: 30px;
+  background-color: rgba(230, 230, 150, 0.502);
+  color: white;
+  border: none;
+  border-radius: 15px;
+}
+</style>
+<body>
+  <p>
+  <button
+  onclick="
+  calculation+='1'
+  console.log(calculation);
+ " class="Calculate">1</button>
+
+
+  <button
+  onclick="
+  calculation+='2'
+  console.log(calculation);
+ " class="Calculate">2</button>
+
+
+  <button
+  onclick="
+  calculation+='3'
+  console.log(calculation);
+ " class="Calculate">3</button>
+
+
+  <button
+  onclick="
+  calculation+=' + '
+  console.log(calculation);
+ " class="Calculate-1">+</button>
+  </p>
+
+
+  <p>
+  <button
+  onclick="
+  calculation+='4'
+  console.log(calculation);
+ "class="Calculate" >4</button>
+
+
+  <button
+  onclick="
+  calculation+='5'
+  console.log(calculation);
+ " class="Calculate">5</button>
+
+
+  <button
+  onclick="
+  calculation+='6'
+  console.log(calculation);
+ "class="Calculate">6</button>
+
+
+  <button
+  onclick="
+  calculation+=' - '
+  console.log(calculation);
+ "class="Calculate-1">-</button>
+
+
+  </p>
+  <p>
+  <button
+  onclick="
+  calculation+='7'
+  console.log(calculation);
+ "class="Calculate">7</button>
+
+
+  <button
+  onclick="
+  calculation+='8'
+  console.log(calculation);
+ "class="Calculate">8</button>
+
+
+  <button
+  onclick="
+  calculation+='9'
+  console.log(calculation);
+ "class="Calculate">9</button>
+
+
+  <button
+  onclick="
+  calculation+=' * '
+  console.log(calculation);
+  " class="Calculate-1">
+  *</button>
+
+
+  </p>
+  <p>
+  <button
+  onclick="
+  calculation+='0'
+  console.log(calculation);
+ "class="Calculate">0</button>
+
+
+  <button
+  onclick="
+  calculation+='.'
+  console.log(calculation);
+ "class="Calculate">.</button>
+
+
+<button
+  onclick="
+  calculation = eval(calculation);
+  console.log(calculation);
+  "class="Calculate">=</button>
+
+
+  <button
+  onclick="
+  calculation+=' / '
+  console.log(calculation);
+ "class="Calculate-1">/</button>
+
+
+  
+  </p>
+
+  <p>
+    <button
+    onclick="
+    calculation = clear(calculation) ;
+    console.log(` ${'Cleared'}`);
+    " id="clear-btn" 
+    class="Calculate Calculate-btn">Clear</button>
+  </p>
+  <script>
+    let calculation ="";
+
+  </script>
+</body>
+</html>

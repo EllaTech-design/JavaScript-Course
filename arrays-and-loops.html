@@ -1,0 +1,220 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arrays and Loops</title>
+  <body>
+    
+    <script>
+      /*
+      const myArray = [10,20,30];
+      console.log(myArray);
+
+     console.log( myArray[0]);
+
+     // changing a value on an array
+     myArray[0] = 99;
+     console.log(myArray);
+
+     // we can arrays on mutliple lines
+     const ourArray =[
+      1,
+      2,
+      4,
+      5,
+      7,
+      9
+     ]
+     console.log(ourArray);
+
+     // arrays can be added inside an array
+     [1, 'hello' , true, {name: 'socks'}, [1, 2]]
+
+     console.log(typeof [1,2]); // out come is it being an object but a special object.
+
+     // Array.isArray is used to check is vaules are arrays
+     console.log(Array.isArray([1, 2]));
+
+     // .length : tells us how many arrays are there in the arraies
+     console.log(ourArray.length);
+
+// .push() : adds values tothe end of an array
+myArray.push(100);
+console.log(myArray);
+
+// .splice() : removes a vaule from an array
+
+myArray.splice(0, 2);
+console.log(myArray);
+*/
+
+
+
+// Loops : allows us to run code over and over again.
+// the loop keeps going when its true
+/// the loop stops going when its false
+
+
+/*
+let i = 1;
+
+// while loop
+// loop creates a slope
+while (i <= 5) {
+  console.log(i);
+  i ++;
+
+};
+
+
+// for loop
+// for and while loops works the same way, for loop is just a shortcut for While loop
+
+for (let i = 1; i <= 5; i ++) {
+   console.log(i);
+};
+
+//standard loop => for
+// non-standard loop => while 
+let randomNumber = 0 ;
+
+while (randomNumber < 0.5) {
+  randomNumber = Math.random();
+}
+
+console.log (randomNumber);
+*/
+
+/*
+// Looping through an array
+const todoList =[
+  'make dinner' ,
+  'wash dishes' ,
+  'watch movies'
+];
+
+for (let index = 0; index < todoList.length ; index ++) {
+  console.log(index);
+
+  //to show vaules
+  const value = todoList[index];
+  console.log(value);
+}
+*/
+
+
+/*
+
+// Accumulator Pattern: creasts variable to store the result
+
+const nums = [1, 1, 3];
+let total = 0;
+
+for (let i = 0; i < nums.length; i ++) {
+   const num = nums[i];
+   total += num;
+}       
+console.log(total);
+
+// create a copy of array with each number doubled
+
+const numsDoubled = [];
+
+for (let i = 0; i < nums.length; i ++) {
+  const num = nums[i];
+  numsDoubled.push(num * 2);
+}
+ console.log(numsDoubled);
+
+ */
+
+ //arrays are reference, same as object
+ const array1 = [1, 2, 3];
+ const array2 = array1;
+ array2.push(4);
+ console.log(array1);
+ console.log(array2);
+
+ //changing using (.slice());
+ const array3 = [1, 2, 3];
+ const array4 = array3.slice();
+ array4.push(4);
+ console.log(array3);
+ console.log(array4);
+
+ //destructuring: getting a value out of array
+ const array5 = [1, 2, 3];
+ const [firstValue, secondValue,] = [1,2, 3];
+
+ //two aspect of loop : break(which helps to exist a loop easily) and continue ( lets us to skip 1 iteration)
+// break
+ for(let i = 1; i <= 10; i++){
+  console.log(i);
+  if (i === 8) {
+    break;
+  }
+ }
+
+ //continue
+
+ for(let i = 1; i <= 10; i++){
+  if (i === 3) {
+    continue;
+  }
+  console.log(i);
+  
+ }
+
+ //
+ for(let i = 1; i <= 10; i++){
+  if (i % 3 === 0) {
+    continue;
+  }
+  console.log(i);
+  
+ }
+
+
+ // count from 1 to 10 using a while loop
+
+ let i = 1;
+
+ while (i <= 10) {
+
+   console.log(i);
+   i++;
+ }
+
+ // skp numbers that are divisible by 3(3,6,9)
+let index = 1
+ while ( index <= 10) {
+  if (index % 3 === 0) {
+    index++;
+    continue;
+  }
+  console.log(index);
+  index++;
+ }
+
+ // how to use loops with functions 
+ function doubleArray() {
+
+
+ const nums = [1, 1, 3];
+ const numsDoubled = [];
+
+for (let i = 0; i < nums.length; i ++) {
+  const num = nums[i];
+  if (num === 0) {
+    return numsDoubled;
+  }
+  numsDoubled.push(num * 2);
+}
+ return numsDoubled;
+}
+console.log (doubleArray([1, 1, 3]));
+console.log (doubleArray([2, 2, 5, 0,5]))
+  </script>
+</body>
+</html>

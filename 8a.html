@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 8</title>
+</head>
+<body>
+  <script>
+    const product = {
+      name : 'basket',
+      price : 2095
+    };
+    console.log(product);
+//// Dot notation
+    product.price = 2595;
+    console.log(product);
+
+////// Bracket Notation
+  const product1 = {
+      name : 'basket',
+      price : 2095,
+      ['delivery-time']: '3 days',
+    };
+    console.log(product1);
+
+// using a function
+function comparePrice(productA, productB){
+  if(productA.price < productB.price){
+    return productA;
+  }else if
+   ( productB.price < productA.price){
+    return productB;
+   }else {
+    return(productA, productB);
+   }
+  
+}
+
+const productA = {name: 'Computer', price:1000};
+const productB= {name: 'Torch', price:800};
+const cheaperProduct = comparePrice(productA, productB);
+console.log(cheaperProduct);
+
+
+// Auto boxing
+
+console.log('Good Morning'.toLowerCase());
+  </script>
+</body>
+</html>
